@@ -32,6 +32,7 @@
 ## Collectorset Controller Releases
 | name | version | appVersion | dependencies | Compatible Kubernetes Versions |
 | :---- | :---- | :---- | :---- | :---- |
+| collectorset-controller | [12.10.0](https://github.com/logicmonitor/helm-charts/releases/tag/collectorset-controller-12.10.0) | [v13.12.0](https://hub.docker.com/r/logicmonitor/collectorset-controller/tags?page=1&name=v13.12.0) | <ul> <li>lmutil@0.1.11 https://logicmonitor.github.io/helm-charts</li> </ul> | >= 1.16.0-0 | 
 | collectorset-controller | [12.9.0](https://github.com/logicmonitor/helm-charts/releases/tag/collectorset-controller-12.9.0) | [v13.11.0](https://hub.docker.com/r/logicmonitor/collectorset-controller/tags?page=1&name=v13.11.0) | <ul> <li>lmutil@0.1.11 https://logicmonitor.github.io/helm-charts</li> </ul> | >= 1.16.0-0 | 
 | collectorset-controller | [12.8.0](https://github.com/logicmonitor/helm-charts/releases/tag/collectorset-controller-12.8.0) | [v13.10.0](https://hub.docker.com/r/logicmonitor/collectorset-controller/tags?page=1&name=v13.10.0) | <ul> <li>lmutil@0.1.11 https://logicmonitor.github.io/helm-charts</li> </ul> | >= 1.16.0-0 | 
 | collectorset-controller | [12.7.0](https://github.com/logicmonitor/helm-charts/releases/tag/collectorset-controller-12.7.0) | [v13.9.0](https://hub.docker.com/r/logicmonitor/collectorset-controller/tags?page=1&name=v13.9.0) | <ul> <li>lmutil@0.1.11 https://logicmonitor.github.io/helm-charts</li> </ul> | >= 1.16.0-0 | 
