@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   argus:
   - apiVersion: v2
+    appVersion: v18.8.0
+    created: "2026-12-15T09:55:45.439011284Z"
+    dependencies:
+    - name: lmutil
+      repository: https://logicmonitor.github.io/helm-charts
+      version: 0.1.11
+    description: Automated Kubernetes monitoring
+    digest: abafed2205cfa0633e577878049d1d6ac766a235aac619003ce7286b9218dbd7
+    home: https://logicmonitor.github.io/helm-charts
+    icon: https://logicmonitor.github.io/helm-charts/lm_logo.png
+    kubeVersion: '>= 1.16.0-0'
+    maintainers:
+    - email: argus@logicmonitor.com
+      name: LogicMonitor
+    name: argus
+    urls:
+    - https://github.com/logicmonitor/helm-charts/releases/download/argus-15.8.0/argus-15.8.0.tgz
+    version: 15.8.0
+  - apiVersion: v2
     appVersion: v18.7.0
     created: "2026-11-23T10:13:42.750477431Z"
     dependencies:
@@ -5798,4 +5817,4 @@ entries:
     urls:
     - https://github.com/logicmonitor/helm-charts/releases/download/releasemanager-0.3.0/releasemanager-0.3.0.tgz
     version: 0.3.0
-generated: "2026-12-03T09:52:09.330451813Z"
+generated: "2026-12-15T09:55:45.439530365Z"
